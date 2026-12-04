@@ -1,6 +1,6 @@
 const cobra = 
 {
-    cor:"green",
+    cor:"blue",
     tamanho:10,
     direcao:"direita",
     x:400,
