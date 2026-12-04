@@ -1,11 +1,17 @@
 class Maca extends ObjetoJogo {
-   imagem = new Image();
    constructor(){
         super(30);
-        this.imagem.src='maca.png';
    }
    desenhar(){
-        canvasCtx.drawImage(this.imagem,this.x,this.y
-            ,this.tamanho,this.tamanho)
-   }       
+        canvasCtx.fillStyle = 'orange';
+        canvasCtx.beginPath();
+        canvasCtx.arc(
+            this.x + this.tamanho / 2,
+            this.y + this.tamanho / 2,
+            this.tamanho / 2,
+            0,
+            Math.PI * 2
+        );
+        canvasCtx.fill();
+   }
 }
